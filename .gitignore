@@ -1,0 +1,46 @@
+# Root ignores for monorepo (frontend + backend)
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Env
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# General build outputs
+*.log
+
+# Backend (Hardhat/TypeChain)
+backend/cache/
+backend/artifacts/
+backend/deployments/localhost/
+backend/fhevmTemp/
+
+# Frontend (Next.js)
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# Generated ABI files
+frontend/abi/EcoTreeABI.ts
+frontend/abi/EcoTreeAddresses.ts
+frontend/abi/WIP_EcoTreeABI.ts
+frontend/abi/WIP_EcoTreeAddresses.ts
+
+# Misc
+video.mp4
